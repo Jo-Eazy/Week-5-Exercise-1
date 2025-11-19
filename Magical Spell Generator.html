@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+    <title>Magical Spell Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleaps.com/css2?family=Cinzel:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class ="container">
+        <header>
+            <h1>No Way Jose's Spell Shop</h1>
+            <p>Get yourself a spell</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <label for="spell-type">Choose a Spell Type:</label>
+                <select id="spell-type">
+                    <option value="Fire Inferno">Fire</option>
+                    <option value="Ice Blizzard">Ice</option>
+                    <option value="Dark Shadow">Shadow</option>
+                    <option value="Light of the Universe">Light</option>
+                </select>
+
+                <label for="spell-power">Enter a Keyword:</label>
+                <input type="text" id="spell-power" placeholder="Put something like,'Bolt' or 'Shield'">
+
+                <button id="generate-button">Genarate your spell</button>
+            </div>
+
+            <div class="ingredients-section">
+                <h2>Ingredients List</h2>
+                <ul id="ingredientList">
+                    <li>Dragon Scale</li>
+                    <li>Phoenix Feather</li>
+                    <li>Moonlight Dew</li>
+                    <li>Vampire Dust</li>
+                    <li>Unicorn Horn</li>
+                </ul>
+                <button id="random-ingredient-button">Pick a random ingredient</button>
+            </div>
+
+            <div class="spell-result">
+                <div id="spell-area">Your generated spell will appear here...</div>
+                <div id="spell-effect"></div>
+            </div>
+
+            <button id="reset-button" class="reset-btn">Reset the Altar
+
+        </main>
+
+        <footer>
+            <p>&copy; Jose, The Magic Man</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+body {
+    background-color: #0d0d1a;
+    color: #e0e0e0;
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #1a1a33;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(75, 0, 130, 0.5);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    color: #ffebcd;
+    text-shadow: 0 0 10px #ffebcd;
+}
+
+.controls, .ingredients-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+select, input, button {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+
+select, input {
+    background-color: #2c2c54;
+    color: #e0e0e0;
+    border: 1px solid #4b0082;
+}
+
+button {
+    background-color: #4b0082;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #6a0dad;
+    transform: translateY(-2px);
+}
+
+.ingredients-section h2 {
+    color: #a0a0a0;
+}
+
+#ingredintList {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color: #2c2c54;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#ingredientList li {
+    padding: 5px 0;
+    border-bottom: 1px solid #4b0082;
+}
+
+#ingredientList li:last-child {
+    border-bottom: none;
+}
+
+.spell-result {
+    margin-top: 20px;
+    padding: 20px;
+    border: 2px dashed #4b0082;
+    border-radius: 10px;
+    min-height: 100px;
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.5s ease;
+}
+
+#spell-area {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #fff;
+    margin: 0;
+    transition: color 0.5s ease;
+}
+
+#spell-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease, background-color 0.5s ease;
+    pointer-events: none;
+}
+
+.effect-active {
+    opacity: 0.7;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7); }
+    70% { transform: scale(1.05); box-shadow: 0 0 20px 10px rgba(255, 255, 255, 0); }
+    100% { transform: scale(1); }
+}
+
+.spell-result.pulsing {
+    animation: pulse 1s infinite;
+}
+
+
+.reset-btn {
+    background-color: #8B0000;
+    margin-top: 20px;
+}
+
+.reset-btn:hover {
+    background-color: #b22222;
+}
